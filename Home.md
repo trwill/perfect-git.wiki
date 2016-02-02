@@ -1,6 +1,8 @@
 # Some stuff I like 
 
 The perfect alias file (WIP) 
+- [url "https://"]
+	insteadOf = git://
 - [core]
 	- autocrlf = true
 	- editor = 'c:/sublime text 2/sublime_text.exe' -w
